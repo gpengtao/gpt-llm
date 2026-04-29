@@ -1,0 +1,7 @@
+# LangGraph 学习工程依赖
+# 安装命令：pip install -r requirements.txt
+
+langgraph==1.1.10
+langchain-deepseek==1.0.1
+langchain-core==1.3.2
+python-dotenv==1.2.2

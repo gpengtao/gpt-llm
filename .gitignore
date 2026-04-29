@@ -1,0 +1,49 @@
+# kdiff3 ignore
+*.orig
+# maven ignore
+target/
+# eclipse ignore
+.settings/
+.project
+.classpath
+# idea ignore
+.idea/
+.vscode/
+*.ipr
+*.iml
+*.iws
+# temp ignore
+*.log
+*.cache
+*.diff
+*.patch
+*.tmp
+# system ignore
+.DS_Store
+Thumbs.db
+# package ignore (optional)
+# *.jar
+# *.war
+# *.zip
+# *.tar
+# *.tar.gz
+/data
+/logs
+/cookies
+
+# 忽略错误创建的 cookie 目录
+*cookies*operator_ticket*
+
+*.pyc
+__pycache__/
+
+venv
+data
+cookies
+logs
+
+/.venv/
+
+# recruit_agent 分发打包产物（tools/pack_recruit.py 输出）
+/dist/
+
